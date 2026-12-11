@@ -1,0 +1,18 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-1mdmwuj0\main.py", line 2, in <module>
+    ds2 = list(map(int, input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-ous0bw55\main.py", line 2, in <module>
+    ds2 = list(map(int, input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\TOANTH~1\AppData\Local\Temp\py-run-44a_p4ik\main.py", line 2, in <module>
+    ds2 = list(map(int, input().split()))
+                        ~~~~~^^
+EOFError: EOF when reading a line
